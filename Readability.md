@@ -3,4 +3,5 @@ Readability refers to the ease with which a person can decipher what a name _say
 There are a few important factors regarding readability:
 - [Word Density](Word Density)
 - [Word Length](Word Length)
-- [Word Selection](Word Selection)
+- [Dialect](Dialect)
+- [Domain](Domain)
