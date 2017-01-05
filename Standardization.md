@@ -6,4 +6,4 @@ In any of these cases it is important to have [Consistency](Consistency).
 
 [Technology](Technology) is an important driver in naming consistency.
 
-[Culture](Culture) 
+Of all, perhaps [Culture](Culture) the most influential force upon naming standards.
