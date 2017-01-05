@@ -2,7 +2,7 @@
 
 [Readability](Readability)
 
-[Consistency](Consistency)
+[Standardization](Standardization)
 
 [Coherence](Coherence)
 
